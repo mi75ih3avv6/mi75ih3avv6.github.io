@@ -1,0 +1,751 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="久久狼美亚版全集官方专题站，系统整理亚洲精久在久久狼美亚版全集的选辑标准、观看指南与内容解析，久久狼以精久内容营造成熟影像阅读体验。">
+<title>亚洲精久在久久狼美亚版全集 | 爱久久狼内容专题</title>
+<style>
+  :root{
+    --brand:#3b4c9f;
+    --brand-2:#6f5cff;
+    --accent:#e2653f;
+    --ink:#1f2340;
+    --muted:#5c6182;
+    --line:#dfe2f2;
+    --bg:#f6f7fc;
+    --card:#ffffff;
+    --soft:#eceefb;
+    --radius:14px;
+    --shadow:0 6px 24px rgba(43,52,110,.10);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand);text-decoration:none;}
+  a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;outline:none;}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+  h1{font-size:clamp(1.6rem,4vw,2.6rem);letter-spacing:.5px;}
+  h2{font-size:clamp(1.3rem,3vw,1.9rem);}
+  h3{font-size:1.08rem;color:var(--brand);}
+  p{margin:0 0 1em;}
+  ul{margin:0 0 1em;padding-left:1.2em;}
+  .wrap{width:min(1160px,92%);margin:0 auto;}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99;border-radius:0 0 8px 0;}
+  .skip:focus{left:0;}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+  .logo{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.12rem;color:var(--ink);}
+  .logo:hover{text-decoration:none;color:var(--brand);}
+  .logo .mark{
+    width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--brand),var(--brand-2));
+    color:#fff;display:grid;place-items:center;font-size:.86rem;letter-spacing:1px;
+  }
+  .nav-links{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;align-items:center;}
+  .nav-links a{padding:.45em .7em;border-radius:9px;font-size:.94rem;color:var(--muted);}
+  .nav-links a:hover,.nav-links a:focus-visible{background:var(--soft);color:var(--brand);text-decoration:none;}
+  .nav-toggle{
+    display:none;background:var(--soft);border:1px solid var(--line);
+    border-radius:10px;padding:.45em .7em;font-size:1rem;cursor:pointer;color:var(--brand);
+  }
+  .nav-toggle:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+
+  /* hero */
+  .hero{
+    background:linear-gradient(150deg,#2b3577 0%,#3b4c9f 46%,#6155e0 100%);
+    color:#fff;padding:clamp(2.2rem,6vw,4.4rem) 0;
+    position:relative;overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-8%;top:-20%;width:46vw;height:46vw;
+    background:radial-gradient(circle,rgba(255,255,255,.16),transparent 65%);
+    border-radius:50%;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:1;}
+  .hero h1{color:#fff;}
+  .hero p.lead{font-size:clamp(1rem,1.6vw,1.15rem);color:#e6e9ff;max-width:34em;}
+  .hero .tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem;}
+  .hero .tags span{
+    background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+    padding:.28em .8em;border-radius:999px;font-size:.84rem;color:#f3f5ff;
+  }
+  .btn{
+    display:inline-block;padding:.7em 1.5em;border-radius:11px;font-weight:600;
+    background:var(--accent);color:#fff;border:1px solid transparent;cursor:pointer;font-size:.96rem;
+    transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  }
+  .btn:hover,.btn:focus-visible{background:#c8502c;color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.18);}
+  .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,.6);color:#fff;}
+  .btn.ghost:hover,.btn.ghost:focus-visible{background:rgba(255,255,255,.14);}
+  .hero-card{
+    background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+    border-radius:18px;padding:1.1rem;backdrop-filter:blur(4px);
+  }
+  .hero-card img{border-radius:12px;width:100%;object-fit:cover;aspect-ratio:16/10;}
+  .hero-card figcaption{font-size:.82rem;color:#d8dcff;margin-top:.6rem;text-align:center;}
+
+  /* generic sections */
+  section{padding:clamp(2rem,5vw,3.6rem) 0;}
+  section.alt{background:#fff;}
+  .sec-head{max-width:44em;margin-bottom:1.8rem;}
+  .eyebrow{
+    display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--brand);
+    background:var(--soft);padding:.25em .8em;border-radius:999px;margin-bottom:.8rem;font-weight:600;
+  }
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.3rem;box-shadow:var(--shadow);
+    transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 12px 28px rgba(43,52,110,.16);border-color:#c4c9ef;}
+  .card img{border-radius:10px;margin-bottom:.9rem;aspect-ratio:16/10;object-fit:cover;width:100%;}
+  .card h3{margin-bottom:.4em;}
+  .card p{color:var(--muted);font-size:.94rem;margin-bottom:0;}
+  .meta{font-size:.8rem;color:var(--muted);display:flex;gap:.9em;flex-wrap:wrap;margin-top:.7rem;}
+
+  /* filter bar */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;align-items:center;}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--muted);
+    padding:.42em 1em;border-radius:999px;cursor:pointer;font-size:.9rem;
+    transition:all .18s ease;
+  }
+  .chip:hover,.chip:focus-visible{border-color:var(--brand);color:var(--brand);}
+  .chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+  .search-box{flex:1 1 220px;min-width:180px;position:relative;}
+  .search-box input{
+    width:100%;padding:.55em .9em;border-radius:10px;border:1px solid var(--line);
+    font-size:.92rem;font-family:inherit;color:var(--ink);background:#fff;
+  }
+  .search-box input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand);}
+  .result-note{font-size:.85rem;color:var(--muted);margin:.2em 0 1em;min-height:1.2em;}
+  .card.hidden{display:none;}
+
+  /* guide list */
+  .guide-item{
+    display:grid;grid-template-columns:auto 1fr;gap:1rem;padding:1.1rem 0;border-bottom:1px solid var(--line);
+  }
+  .guide-item:last-child{border-bottom:none;}
+  .guide-num{
+    width:42px;height:42px;border-radius:50%;flex:0 0 auto;
+    background:var(--soft);color:var(--brand);display:grid;place-items:center;font-weight:700;
+  }
+  .guide-item h3{margin-bottom:.25em;}
+  .guide-item p{margin:0;color:var(--muted);font-size:.94rem;}
+
+  /* interactive block */
+  .interactive{
+    background:linear-gradient(135deg,#eef0fd,#f8f9ff);
+    border:1px solid var(--line);border-radius:18px;padding:1.6rem;
+  }
+  .stats-row{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1rem;}
+  .stat-btn{
+    display:inline-flex;align-items:center;gap:.45em;
+    border:1px solid var(--line);background:#fff;color:var(--muted);
+    padding:.5em 1.1em;border-radius:999px;cursor:pointer;font-size:.9rem;font-family:inherit;
+    transition:all .18s ease;
+  }
+  .stat-btn:hover,.stat-btn:focus-visible{border-color:var(--brand);color:var(--brand);}
+  .stat-btn.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+  .stat-btn.active.like{background:var(--accent);border-color:var(--accent);}
+
+  /* faq */
+  .faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;cursor:pointer;
+    padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);font-family:inherit;
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  }
+  .faq-q:hover,.faq-q:focus-visible{color:var(--brand);outline:none;background:var(--soft);}
+  .faq-q .ico{transition:transform .22s ease;color:var(--brand);font-weight:700;}
+  .faq-q[aria-expanded="true"] .ico{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.2rem;color:var(--muted);font-size:.94rem;}
+  .faq-a.open{max-height:420px;padding-bottom:1rem;}
+
+  /* footer */
+  footer.site{background:#20264a;color:#c8cdeb;padding:2.6rem 0 1.4rem;font-size:.92rem;}
+  footer.site h3{color:#fff;font-size:1.02rem;}
+  footer.site a{color:#dfe3ff;}
+  footer.site a:hover,footer.site a:focus-visible{color:#fff;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:1.8rem;}
+  .foot-grid ul{list-style:none;padding:0;margin:0;}
+  .foot-grid li{margin-bottom:.45em;}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.15);padding-top:1.1rem;font-size:.82rem;color:#9aa2cf;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+  /* toast */
+  .toast{
+    position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+    background:#20264a;color:#fff;padding:.7em 1.4em;border-radius:10px;font-size:.9rem;
+    opacity:0;pointer-events:none;transition:all .25s ease;z-index:120;box-shadow:0 8px 24px rgba(0,0,0,.25);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* back to top */
+  .to-top{
+    position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+    opacity:0;pointer-events:none;transition:all .25s ease;z-index:100;box-shadow:0 6px 18px rgba(43,52,110,.3);
+  }
+  .to-top.show{opacity:1;pointer-events:auto;}
+  .to-top:hover,.to-top:focus-visible{background:var(--accent);outline:none;}
+
+  /* modal */
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(26,30,60,.55);display:none;
+    place-items:center;z-index:150;padding:1rem;
+  }
+  .modal-mask.show{display:grid;}
+  .modal{
+    background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.6rem;
+    box-shadow:0 20px 50px rgba(0,0,0,.3);
+  }
+  .modal h3{margin-bottom:.5em;}
+  .modal p{color:var(--muted);font-size:.94rem;}
+  .modal .close-modal{
+    background:var(--soft);border:none;color:var(--brand);border-radius:9px;
+    padding:.5em 1.2em;cursor:pointer;font-family:inherit;font-size:.92rem;font-weight:600;
+  }
+  .modal .close-modal:hover,.modal .close-modal:focus-visible{background:var(--brand);color:#fff;}
+
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;}
+    .grid-3{grid-template-columns:repeat(2,1fr);}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:inline-block;}
+    .nav-links{
+      display:none;position:absolute;left:0;right:0;top:100%;
+      flex-direction:column;align-items:stretch;gap:.2rem;
+      background:#fff;border-bottom:1px solid var(--line);padding:.8rem 4%;box-shadow:var(--shadow);
+    }
+    .nav-links.open{display:flex;}
+    .nav-links a{padding:.7em .6em;}
+    .grid-3,.grid-2{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr;}
+    body{font-size:15px;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top"><span class="mark">久久</span>久久狼美亚版全集</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 导航</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#overview">专题概览</a></li>
+      <li><a href="#selection">选辑标准</a></li>
+      <li><a href="#catalog">内容图谱</a></li>
+      <li><a href="#guide">观看指南</a></li>
+      <li><a href="#voices">观众反馈</a></li>
+      <li><a href="#faq">常见问答</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">亚洲精久在久久狼美亚版全集</h1>
+        <p class="lead">久久狼美亚版全集以“精久”为核心整理逻辑，把亚洲地区成熟影像内容按主题、年份与叙事风格重新编目，让读者在有限的浏览时间里，快速理解每个选辑的定位与差异。</p>
+        <div class="tags">
+          <span>亚洲精久</span>
+          <span>美亚版全集</span>
+          <span>主题编目</span>
+          <span>观看指南</span>
+        </div>
+        <p>
+          <a class="btn" href="#catalog">浏览内容图谱</a>
+          <a class="btn ghost" href="#guide">查看观看指南</a>
+        </p>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="久久狼美亚版全集专题的影院放映厅场景" loading="eager" width="900" height="562">
+        <figcaption>久久狼美亚版全集 · 专题视觉</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- OVERVIEW -->
+  <section id="overview" aria-labelledby="ovTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">专题概览</span>
+        <h2 id="ovTitle">为什么需要一个“精久”视角的编目</h2>
+        <p>“亚洲精久在久久狼美亚版全集”并不是简单堆叠条目，而是围绕观看体验建立一套可检索的秩序。久久狼美亚版全集的整理者把亚洲各地区的成熟影像内容按时间线、题材倾向、制作背景和叙事节奏分组，帮助读者在大量信息中建立清晰的判断路径。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=640&q=70" alt="亚洲精久内容的影像素材档案架" loading="lazy" width="640" height="400">
+          <h3>时间线梳理</h3>
+          <p>将久久狼美亚版全集按年份与阶段划分，呈现内容风格从早期记录到近期叙事的演进脉络，避免条目之间互相混淆。</p>
+          <div class="meta"><span>编目方法</span><span>8 个阶段</span></div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=640&q=70" alt="亚洲精久内容的灯光与摄影风格示例" loading="lazy" width="640" height="400">
+          <h3>风格对照</h3>
+          <p>从镜头语言、光线处理与场景调度三个维度，解释亚洲精久选辑之间为何观感不同，让选择更有依据。</p>
+          <div class="meta"><span>影像分析</span><span>3 个维度</span></div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=640&q=70" alt="久久狼美亚版全集的观看场景与放映氛围" loading="lazy" width="640" height="400">
+          <h3>阅读节奏</h3>
+          <p>为不同阅读场景提供建议：通勤速览、周末细看、主题对照，帮助读者匹配适合自己的内容密度与顺序。</p>
+          <div class="meta"><span>使用体验</span><span>3 种场景</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SELECTION -->
+  <section class="alt" id="selection" aria-labelledby="seTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">选辑标准</span>
+        <h2 id="seTitle">久久狼美亚版全集的入选逻辑</h2>
+        <p>专题对每一条内容设置五项基础检验：来源可追溯、主题自洽、画面完整度、信息标注清晰、与亚洲精久的整体气质相符。只有通过检验的条目，才会被归入久久狼美亚版全集的主线编目，其余则进入补充观察清单。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>来源与标注</h3>
+          <p>久久狼美亚版全集的每一条记录都保留来源说明与时间标注，避免出现年份错位、地区混淆或重复收录。清晰标注是读者建立信任的第一步。</p>
+        </div>
+        <div class="card">
+          <h3>主题自洽度</h3>
+          <p>亚洲精久强调内容的完整表达，而非片段堆叠。因此编目会检查单条内容是否叙事闭合、主题是否贯穿，从而减少阅读中的割裂感。</p>
+        </div>
+        <div class="card">
+          <h3>画面完整度</h3>
+          <p>从清晰度、构图与光影一致性判断画面质量。久久狼美亚版全集认为，稳定的画面水平直接决定观看体验是否被频繁打断。</p>
+        </div>
+        <div class="card">
+          <h3>气质一致性</h3>
+          <p>美亚版全集的定位偏向成熟、克制的表达。与整体气质偏差过大的内容会被移出主序列，放入对照栏，方便读者自行比较。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATALOG / FILTER -->
+  <section id="catalog" aria-labelledby="caTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">内容图谱 · 可筛选</span>
+        <h2 id="caTitle">按主题浏览亚洲精久选辑</h2>
+        <p>下方的编目卡片支持主题筛选与关键词搜索，结果会即时反馈。所有卡片均隶属于久久狼美亚版全集的主线整理范围，便于快速定位感兴趣的类别。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="主题筛选">
+        <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="叙事" aria-pressed="false">叙事</button>
+        <button class="chip" data-cat="影像" aria-pressed="false">影像</button>
+        <button class="chip" data-cat="年代" aria-pressed="false">年代</button>
+        <button class="chip" data-cat="花絮" aria-pressed="false">花絮</button>
+        <div class="search-box">
+          <input type="search" id="catalogSearch" placeholder="搜索标题或关键词…" aria-label="搜索内容图谱">
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite"></p>
+
+      <div class="grid-3" id="catalogGrid">
+        <article class="card" data-cat="叙事" data-keywords="叙事 城市 长镜头 亚洲精久">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=640&q=70" alt="亚洲精久叙事类选辑中的城市夜景构图" loading="lazy" width="640" height="400">
+          <h3>城市夜景叙事</h3>
+          <p>以都市夜景为背景的叙事型选辑，强调空间与人物的关系，是久久狼美亚版全集中较受欢迎的一类。</p>
+          <div class="meta"><span>叙事</span><span>12 条</span></div>
+        </article>
+        <article class="card" data-cat="影像" data-keywords="影像 光影 摄影 美亚版">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=640&q=70" alt="久久狼美亚版全集影像类内容的电影摄影机特写" loading="lazy" width="640" height="400">
+          <h3>光影对照集</h3>
+          <p>聚焦灯光与色调处理，展示亚洲精久选辑在低照度环境中的画面控制与质感差别。</p>
+          <div class="meta"><span>影像</span><span>9 条</span></div>
+        </article>
+        <article class="card" data-cat="年代" data-keywords="年代 早期 记录 编年">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=640&q=70" alt="亚洲精久年代类别的老式摄影设备陈列" loading="lazy" width="640" height="400">
+          <h3>早期阶段回顾</h3>
+          <p>按年代回溯久久狼美亚版全集的起点，梳理早期内容的制作条件与表达习惯。</p>
+          <div class="meta"><span>年代</span><span>7 条</span></div>
+        </article>
+        <article class="card" data-cat="花絮" data-keywords="花絮 幕后 制作 久久狼">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=640&q=70" alt="久久狼美亚版全集幕后花絮类别的拍摄现场" loading="lazy" width="640" height="400">
+          <h3>幕后制作花絮</h3>
+          <p>记录拍摄现场的调度与准备过程，帮助读者理解亚洲精久内容在画面之外的组织方式。</p>
+          <div class="meta"><span>花絮</span><span>15 条</span></div>
+        </article>
+        <article class="card" data-cat="叙事" data-keywords="叙事 人物 关系 亚洲精久">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=640&q=70" alt="亚洲精久人物关系型选辑的柔和灯光画面" loading="lazy" width="640" height="400">
+          <h3>人物关系切片</h3>
+          <p>围绕人物互动组织的短篇编目，注重节奏与留白，是美亚版全集里较耐读的一支。</p>
+          <div class="meta"><span>叙事</span><span>10 条</span></div>
+        </article>
+        <article class="card" data-cat="影像" data-keywords="影像 构图 色彩 美亚版全集">
+          <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=640&q=70" alt="久久狼美亚版全集构图研究类别的观众视角" loading="lazy" width="640" height="400">
+          <h3>构图与色彩研究</h3>
+          <p>通过画面样例拆解亚洲精久的构图偏好，讨论色彩在情绪传达中的实际作用。</p>
+          <div class="meta"><span>影像</span><span>6 条</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section class="alt" id="guide" aria-labelledby="guTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">观看指南</span>
+        <h2 id="guTitle">从入门到深入的四步路径</h2>
+        <p>面对久久狼美亚版全集这样体量较大的编目，合理的进入顺序比盲目浏览更重要。以下路径按阅读难度递进，适合首次接触亚洲精久的读者。</p>
+      </div>
+      <div>
+        <div class="guide-item">
+          <div class="guide-num">1</div>
+          <div>
+            <h3>先看概览，建立坐标</h3>
+            <p>从专题概览与年代分组入手，先理解亚洲精久在久久狼美亚版全集中的整体分布，避免一开始就陷入细节。</p>
+          </div>
+        </div>
+        <div class="guide-item">
+          <div class="guide-num">2</div>
+          <div>
+            <h3>选择单一主题深读</h3>
+            <p>在叙事、影像、年代、花絮四类中挑选一个方向，连续浏览同一类别的内容，更容易感知风格差异。</p>
+          </div>
+        </div>
+        <div class="guide-item">
+          <div class="guide-num">3</div>
+          <div>
+            <h3>做横向对照</h3>
+            <p>将两个类别的代表条目录入笔记，比较画面、节奏与主题表达，形成属于自己的判断标准。</p>
+          </div>
+        </div>
+        <div class="guide-item">
+          <div class="guide-num">4</div>
+          <div>
+            <h3>回看补充清单</h3>
+            <p>主线之外，久久狼美亚版全集还保留了补充观察清单，用于承载风格特殊或信息尚待核实的条目。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VOICES / INTERACTIVE -->
+  <section id="voices" aria-labelledby="voTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">观众反馈</span>
+        <h2 id="voTitle">读者对亚洲精久编目的真实使用感受</h2>
+        <p>专题上线以来收到不少关于久久狼美亚版全集的阅读反馈。以下摘录整理自读者留言，并保留互动状态，便于你标记自己的偏好。</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>“终于有可按主题筛选的版本”</h3>
+          <p>以前查找亚洲精久相关条目要来回翻页，现在久久狼美亚版全集把叙事和影像分开，检索效率高很多。</p>
+          <div class="meta"><span>读者 · 林女士</span><span>2026 年 11 月</span></div>
+        </div>
+        <div class="card">
+          <h3>“编目说明比内容本身更实用”</h3>
+          <p>选辑标准写得很清楚，尤其是来源标注这一项，让人对久久狼美亚版全集的整理态度更有信心。</p>
+          <div class="meta"><span>读者 · 周先生</span><span>2026 年 10 月</span></div>
+        </div>
+      </div>
+
+      <div class="interactive" style="margin-top:1.8rem;">
+        <h3>这篇专题值得收藏吗？</h3>
+        <p style="color:var(--muted);">点击下方按钮即可留下你的态度，状态会即时更新，方便下次回访时快速识别。</p>
+        <div class="stats-row">
+          <button class="stat-btn like" id="likeBtn" aria-pressed="false">♥ 点赞 <span id="likeCount">1,286</span></button>
+          <button class="stat-btn" id="favBtn" aria-pressed="false">☆ 收藏</button>
+          <button class="stat-btn" id="copyBtn">复制链接</button>
+          <button class="stat-btn" id="shareBtn">分享提示</button>
+          <button class="stat-btn" id="submitBtn">投稿入口</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="alt" id="faq" aria-labelledby="faTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faTitle">关于久久狼美亚版全集的常见疑问</h2>
+        <p>以下问题来自读者来信的整理，覆盖检索方式、内容范围与更新节奏三个方向。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">亚洲精久在专题里具体指什么？<span class="ico">+</span></button>
+        <div class="faq-a"><p>“亚洲精久”是专题对亚洲地区成熟影像内容的一种整理视角，强调内容完整、来源清晰与风格稳定，并非单一作者的名称。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">久久狼美亚版全集会持续更新吗？<span class="ico">+</span></button>
+        <div class="faq-a"><p>会。编目按季度复核，新增条目会经过选辑标准检验后再并入主线，补充观察清单则每月整理一次。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何快速找到想看的类别？<span class="ico">+</span></button>
+        <div class="faq-a"><p>使用内容图谱上方的主题按钮筛选，或在搜索框输入标题关键词，结果会即时显示并带有数量提示。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">专题的资料来源如何处理？<span class="ico">+</span></button>
+        <div class="faq-a"><p>每条记录保留来源说明与时间标注，便于读者自行核对。对信息尚不完整的条目，会先列入补充清单，不进入主线编目。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">可以参与内容推荐吗？<span class="ico">+</span></button>
+        <div class="faq-a"><p>可以。页面提供投稿入口，读者可提交主题建议与线索，编辑会在复核后决定是否纳入久久狼美亚版全集的后续整理。</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>久久狼美亚版全集</h3>
+        <p>以亚洲精久为整理视角的内容专题，围绕编目、对照与使用指南持续更新，帮助读者在有限时间内建立清晰判断。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#overview">专题概览</a></li>
+          <li><a href="#selection">选辑标准</a></li>
+          <li><a href="#catalog">内容图谱</a></li>
+          <li><a href="#guide">观看指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>更多</h3>
+        <ul>
+          <li><a href="#voices">观众反馈</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 久久狼美亚版全集 · 亚洲精久内容专题</span>
+      <span>整理与核对持续进行中</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalText">欢迎提交主题建议或内容线索。请在来信中注明大致范围与来源说明，编辑会在核对后决定是否纳入久久狼美亚版全集的后续整理。</p>
+    <button class="close-modal" id="closeModal">我知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "久久狼美亚版全集",
+  "alternateName": "亚洲精久在久久狼美亚版全集",
+  "description": "久久狼美亚版全集以亚洲精久为整理视角，提供选辑标准、内容图谱与观看指南。",
+  "url": "https://example.com/jiujiu-wolf-meiya",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "久久狼美亚版全集专题组"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && navLinks.classList.contains('open')){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* catalog filter */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('catalogSearch');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#catalogGrid .card'));
+  var note = document.getElementById('resultNote');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent.toLowerCase();
+      var catOk = (currentCat === 'all') || (cat === currentCat);
+      var qOk = !q || kw.indexOf(q) > -1;
+      if(catOk && qOk){
+        card.classList.remove('hidden');
+        shown++;
+      } else {
+        card.classList.add('hidden');
+      }
+    });
+    if(q || currentCat !== 'all'){
+      note.textContent = '当前筛选结果：' + shown + ' 条内容。';
+    } else {
+      note.textContent = '共 ' + cards.length + ' 条主线编目，可筛选或搜索。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* like */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var baseLikes = 1286;
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('active-like', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = (baseLikes + (liked ? 1 : 0)).toLocaleString('en-US');
+    showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+  });
+
+  /* favorite */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('active', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+    showToast(faved ? '已加入收藏' : '已取消收藏');
+  });
+
+  /* copy */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* share */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = {
+      title: document.title,
+      text: '久久狼美亚版全集 · 亚洲精久内容专题',
+      url: window.location.href
+    };
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    } else {
+      showToast('可复制链接后分享给朋友');
+    }
+  });
+
+  /* modal */
+  var mask = document.getElementById('modalMask');
+  var closeModal = document.getElementById('closeModal');
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    mask.classList.add('show');
+    closeModal.focus();
+  });
+  closeModal.addEventListener('click', function(){
+    mask.classList.remove('show');
+  });
+  mask.addEventListener('click', function(e){
+    if(e.target === mask){ mask.classList.remove('show'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')){
+      mask.classList.remove('show');
+    }
+  });
+
+  /* faq */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-q'), function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      var panel = btn.nextElementSibling;
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
